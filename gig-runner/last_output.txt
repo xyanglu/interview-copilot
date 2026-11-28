@@ -5,23 +5,21 @@ RETURNCODE: 0
 Found 1 worthwhile gig:
 
 ============================================================
-1. OpenTrain AI: Full-Stack Engineer
-   Region: Anywhere in the World
-   Score: 124/100 — ai, full-stack, back-end
-   https://weworkremotely.com/remote-jobs/opentrain-ai-full-stack-engineer
+1. Terac: Offensive Cybersecurity Engineers: Build RL Environments for AI Evaluation
+   Region: USA Only
+   Score: 35/100 — ai
+   https://weworkremotely.com/remote-jobs/terac-offensive-cybersecurity-engineers-build-rl-environments-for-ai-evaluation
 
 ---JSON_START---
 [
   {
-    "title": "OpenTrain AI: Full-Stack Engineer",
+    "title": "Terac: Offensive Cybersecurity Engineers: Build RL Environments for AI Evaluation",
     "company": "",
-    "region": "Anywhere in the World",
-    "url": "https://weworkremotely.com/remote-jobs/opentrain-ai-full-stack-engineer",
-    "score": 124,
+    "region": "USA Only",
+    "url": "https://weworkremotely.com/remote-jobs/terac-offensive-cybersecurity-engineers-build-rl-environments-for-ai-evaluation",
+    "score": 35,
     "reasons": [
-      "ai",
-      "full-stack",
-      "back-end"
+      "ai"
     ]
   }
 ]
