@@ -5,21 +5,23 @@ RETURNCODE: 0
 Found 1 worthwhile gig:
 
 ============================================================
-1. Terac: Offensive Cybersecurity Engineers: Build RL Environments for AI Evaluation
-   Region: USA Only
-   Score: 35/100 — ai
-   https://weworkremotely.com/remote-jobs/terac-offensive-cybersecurity-engineers-build-rl-environments-for-ai-evaluation
+1. Toptal: CAD scripting Expert
+   Region: Anywhere in the World
+   Score: 32/100 — ai, python, agent
+   https://weworkremotely.com/remote-jobs/toptal-cad-scripting-expert
 
 ---JSON_START---
 [
   {
-    "title": "Terac: Offensive Cybersecurity Engineers: Build RL Environments for AI Evaluation",
+    "title": "Toptal: CAD scripting Expert",
     "company": "",
-    "region": "USA Only",
-    "url": "https://weworkremotely.com/remote-jobs/terac-offensive-cybersecurity-engineers-build-rl-environments-for-ai-evaluation",
-    "score": 35,
+    "region": "Anywhere in the World",
+    "url": "https://weworkremotely.com/remote-jobs/toptal-cad-scripting-expert",
+    "score": 32,
     "reasons": [
-      "ai"
+      "ai",
+      "python",
+      "agent"
     ]
   }
 ]
