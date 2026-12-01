@@ -2,29 +2,7 @@ RETURNCODE: 0
 --- STDOUT ---
 🔍 Scanning We Work Remotely for AI/ML gigs...
 
-Found 1 worthwhile gig:
+No worthwhile new gigs found.
 
-============================================================
-1. Toptal: CAD scripting Expert
-   Region: Anywhere in the World
-   Score: 32/100 — ai, python, agent
-   https://weworkremotely.com/remote-jobs/toptal-cad-scripting-expert
-
----JSON_START---
-[
-  {
-    "title": "Toptal: CAD scripting Expert",
-    "company": "",
-    "region": "Anywhere in the World",
-    "url": "https://weworkremotely.com/remote-jobs/toptal-cad-scripting-expert",
-    "score": 32,
-    "reasons": [
-      "ai",
-      "python",
-      "agent"
-    ]
-  }
-]
----JSON_END---
 
 --- STDERR ---
