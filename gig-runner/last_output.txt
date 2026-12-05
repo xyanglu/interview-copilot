@@ -2,7 +2,85 @@ RETURNCODE: 0
 --- STDOUT ---
 🔍 Scanning We Work Remotely for AI/ML gigs...
 
-No worthwhile new gigs found.
+Found 4 worthwhile gigs:
 
+============================================================
+1. OpenTrain AI: Full-Stack Engineer
+   Region: Anywhere in the World
+   Score: 132/100 — ai, full-stack, back-end
+   https://weworkremotely.com/remote-jobs/opentrain-ai-full-stack-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs
+
+============================================================
+2. Movement Labs: Senior Data Engineers
+   Region: USA Only
+   Score: 44/100 — ai, rag, python, agent
+   https://weworkremotely.com/remote-jobs/movement-labs-senior-data-engineers?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs
+
+============================================================
+3. Toptal: CAD scripting Expert
+   Region: Anywhere in the World
+   Score: 40/100 — ai, python, agent, full-stack
+   https://weworkremotely.com/remote-jobs/toptal-cad-scripting-expert?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs
+
+============================================================
+4. Think Academy US: 1 on 1 Elementary Math Tutor (Remote in US)
+   Region: USA Only
+   Score: 16/100 — ai, full-stack
+   https://weworkremotely.com/remote-jobs/think-academy-us-1-on-1-elementary-math-tutor-remote-in-us?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs
+
+---JSON_START---
+[
+  {
+    "title": "OpenTrain AI: Full-Stack Engineer",
+    "company": "",
+    "region": "Anywhere in the World",
+    "url": "https://weworkremotely.com/remote-jobs/opentrain-ai-full-stack-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+    "score": 132,
+    "reasons": [
+      "ai",
+      "full-stack",
+      "back-end"
+    ]
+  },
+  {
+    "title": "Movement Labs: Senior Data Engineers",
+    "company": "",
+    "region": "USA Only",
+    "url": "https://weworkremotely.com/remote-jobs/movement-labs-senior-data-engineers?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+    "score": 44,
+    "reasons": [
+      "ai",
+      "rag",
+      "python",
+      "agent",
+      "full-stack"
+    ]
+  },
+  {
+    "title": "Toptal: CAD scripting Expert",
+    "company": "",
+    "region": "Anywhere in the World",
+    "url": "https://weworkremotely.com/remote-jobs/toptal-cad-scripting-expert?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+    "score": 40,
+    "reasons": [
+      "ai",
+      "python",
+      "agent",
+      "full-stack"
+    ]
+  },
+  {
+    "title": "Think Academy US: 1 on 1 Elementary Math Tutor (Remote in US)",
+    "company": "",
+    "region": "USA Only",
+    "url": "https://weworkremotely.com/remote-jobs/think-academy-us-1-on-1-elementary-math-tutor-remote-in-us?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+    "score": 16,
+    "reasons": [
+      "ai",
+      "full-stack"
+    ]
+  }
+]
+---JSON_END---
 
 --- STDERR ---
