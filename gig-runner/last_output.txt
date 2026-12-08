@@ -2,31 +2,7 @@ RETURNCODE: 0
 --- STDOUT ---
 🔍 Scanning We Work Remotely for AI/ML gigs...
 
-Found 1 worthwhile gig:
+No worthwhile new gigs found.
 
-============================================================
-1. Careerflow.ai: Code Reviewer - Golang
-   Region: Latin America Only
-   Score: 43/100 — ai, llm, rag, agent
-   https://weworkremotely.com/remote-jobs/careerflow-ai-code-reviewer-golang?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs
-
----JSON_START---
-[
-  {
-    "title": "Careerflow.ai: Code Reviewer - Golang",
-    "company": "",
-    "region": "Latin America Only",
-    "url": "https://weworkremotely.com/remote-jobs/careerflow-ai-code-reviewer-golang?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-    "score": 43,
-    "reasons": [
-      "ai",
-      "llm",
-      "rag",
-      "agent",
-      "full-stack"
-    ]
-  }
-]
----JSON_END---
 
 --- STDERR ---
